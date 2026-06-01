@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculador de chances - Mega-Sena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Chances - Mega-Sena</h1>
+        <p class="subtitle">Análise Combinatória Aplicada</p>
+
+        <div class="form-group">
+            <label for="qtdNumeros">Quantidade de números jogados:</label>
+            <select id="qtdNumeros">
+                <option value="6" selected>6 números (Aposta Mínima)</option>
+                <option value="7">7 números</option>
+                <option value="8">8 números</option>
+                <option value="9">9 números</option>
+                <option value="10">10 números</option>
+                <option value="11">11 números</option>
+                <option value="12">12 números</option>
+                <option value="13">13 números</option>
+                <option value="14">14 números</option>
+                <option value="15">15 números</option>
+                <option value="16">16 números</option>
+                <option value="17">17 números</option>
+                <option value="18">18 números</option>
+                <option value="19">19 números</option>
+                <option value="20">20 números (Aposta Máxima)</option>
+            </select>
+        </div>
+
+        <button onclick="calcularProbabilidades()">Calcular Chances</button>
+
+        <div class="result-box" id="resultado">
+            <h3>Resultados da sua Aposta:</h3>
+            <div class="result-item" id="resSena"></div>
+            <div class="result-item" id="resQuina"></div>
+            <div class="result-item" id="resQuadra"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
